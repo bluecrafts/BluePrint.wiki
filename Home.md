@@ -73,6 +73,7 @@ For developers adding reporting to their own application.
 | 2.14 | [Diagnostics and Error Handling](Render-14-Diagnostics-And-Errors) |
 | 2.15 | [Thermal and Label Printers](Render-15-Thermal-And-Label-Printers) |
 | 2.16 | [Multilingual Reports](Render-16-Multilingual-Reports) |
+| 2.17 | [Reading Barcodes From Images](Render-17-Reading-Barcodes) |
 
 ## Designer Embedding Guide
 

@@ -238,4 +238,5 @@ PDF417 and Aztec on one page, so you can hold them next to each other before cho
 
 **See also** — [Element Reference](Studio-12-Element-Reference) ·
 [Property Reference](Reference-09-Property-Reference) ·
-[Report Template File Format](Reference-01-BPT-File-Format)
+[Report Template File Format](Reference-01-BPT-File-Format) ·
+[Reading Barcodes From Images](Render-17-Reading-Barcodes)

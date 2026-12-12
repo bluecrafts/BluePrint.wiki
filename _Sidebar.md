@@ -52,6 +52,7 @@
 - [Diagnostics And Errors](Render-14-Diagnostics-And-Errors)
 - [Thermal And Label Printers](Render-15-Thermal-And-Label-Printers)
 - [Multilingual Reports](Render-16-Multilingual-Reports)
+- [Reading Barcodes](Render-17-Reading-Barcodes)
 
 **Designer Embedding**
 
