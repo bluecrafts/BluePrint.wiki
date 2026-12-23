@@ -33,7 +33,8 @@ detect a misread.
 
 **Clear margin**
 : The blank space a barcode needs around it so that a scanner can find its edges. Taken from inside
-the element's box.
+the element's box, and counted as part of the barcode when it is aligned. Called **Quiet Zone** in
+the property panel.
 
 **Computed element**
 : An element that shows the result of an expression rather than a column.

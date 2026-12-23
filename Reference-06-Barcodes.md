@@ -58,9 +58,14 @@ bars come out in the preview, in PDF, in an image, and on paper.
 | **QR error correction** | M | QR Code |
 | **Aztec error correction** | 23% | Aztec |
 | **Rectangular** | off | DataMatrix · GS1 DataMatrix |
+| **Clear margin** | the standard for the type | Every type except EAN · UPC · Swiss QR. See [Clear margin](#clear-margin) |
+| **Module width** | worked out from the box | Every type except Swiss QR. See [Sizing](#sizing) |
 
 A setting that does not apply to the chosen type is ignored, and the designer hides it, so you
 cannot set something that will have no effect.
+
+The element's **horizontal alignment** also matters for a barcode. It decides where the whole barcode
+sits in its box — see [Position in the box](#position-in-the-box).
 
 ---
 
@@ -153,12 +158,50 @@ Things to know:
   recommend. A smaller box shows a placeholder instead of a code, and the designer warns about it.
 - Show text, clear margin, module width, error correction and character encoding do not apply, and
   the designer hides them.
+- Keep the horizontal alignment at **Center**, so that the 5 mm margin is the same on both sides.
 
 > SIX Interbank Clearing Ltd holds the rights to the QR-bill, including the Swiss QR Code with its
 > cross, and their use is governed by its *Swiss Implementation Guidelines for the QR-bill*.
 > BluePrint follows version 2.4 of those guidelines. **It is not certified or endorsed by SIX.**
 > Using QR-bills, and any questions about them for SIX or your bank, are for you to take up with
 > them directly. "QR Code" is a registered trademark of DENSO WAVE INCORPORATED.
+
+---
+
+## Position in the box
+
+A barcode is usually smaller than the box you draw, because its bars are a whole number of dots wide
+and it keeps its proportions. The element's **horizontal alignment** decides where the barcode goes in
+the space that is left. It moves the bars and the text under them together:
+
+| Alignment | Bars | Text under the bars |
+|---|---|---|
+| **Left** | Against the left edge of the box | Starts under the first bar |
+| **Center** | In the middle of the box | Centered under the bars |
+| **Right** | Against the right edge of the box | Ends under the last bar |
+
+![The same Code 128 barcode in four boxes: aligned Left, Center and Right, and Left with Clear margin 0, where the first bar touches the edge of the box](images/reference-06-barcode-position.png)
+
+The grey frame is the element's box. In the first three rows the clear margin keeps the bars away
+from the edge; in the last one it is set to `0`.
+
+- The **clear margin is part of the barcode**, so with Left the first bar sits one clear margin in from
+  the edge. To put the first bar on the edge itself, set **Clear margin** to `0` as well. Then leave
+  that much blank space next to the element on the label yourself, or a scanner may not find the
+  barcode.
+- EAN and UPC digits always sit in their standard places under the bars, and move with them.
+- A barcode turned 180° stays on the side you chose, as seen on the paper. A barcode turned 90° or 270°
+  is always centered, and the designer disables the alignment buttons.
+- A new barcode starts out centered.
+- The vertical alignment does not move a barcode. Linear types fill the height of the box and 2D types
+  stay in the middle.
+
+**A product label** with the name, the barcode and the price lined up on the left: set the barcode's
+alignment to **Left** and its **Clear margin** to `0`, and leave a little blank space to the left of
+the label's text column.
+
+> Earlier versions always centered the bars and moved only the text. A report that sets a barcode to
+> Left or Right now moves the bars as well. Set it to **Center** to keep the previous look.
 
 ---
 
@@ -175,6 +218,14 @@ edges. BluePrint reserves it inside the element's box:
 | DataMatrix | 1 module all round |
 | PDF417 | 2 modules all round |
 | **Aztec** | **None** — the standard does not require any |
+
+These are the defaults. The **Clear margin** setting replaces them, in modules, on both sides. A
+margin smaller than the standard is allowed, for example to line a barcode up with text, but the
+designer warns about it, because some scanners will not read the result.
+
+**EAN and UPC always use the standard margin**, and the designer hides the setting for them. Some of
+their printed digits sit inside the margin, so a narrower one would cut them off. Swiss QR also uses
+its own fixed margin.
 
 That margin comes out of the box you drew, so **a box that is only just big enough produces a
 barcode smaller than you expected.** If a barcode looks cramped, make its box larger rather than
@@ -193,6 +244,11 @@ reducing its resolution.
 
 If you cannot make a barcode big enough, the fix is usually less data, not smaller bars. An account
 number scans; the account number with the customer's name appended may not.
+
+**Module width** fixes the width of the narrowest bar instead of working it out from the box. It is
+in the report's unit: in a centimetre report, `0.025` is 0.25 mm, and `0.25` is 2.5 mm — too wide for
+most labels, which shows a placeholder. The value moves in steps of 1/96 inch, about 0.26 mm, so
+small differences such as 0.25 mm and 0.33 mm come out the same. Leave it empty to fit the box.
 
 ---
 

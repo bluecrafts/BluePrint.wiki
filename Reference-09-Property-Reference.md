@@ -273,6 +273,9 @@ Line elements use their end points rather than `bounds`.
 | QR error correction | `barcode.qrEcLevel` | `M` |
 | Aztec error correction | `barcode.aztecEcPercent` | `23` |
 | Rectangular DataMatrix | `barcode.dataMatrixRectangular` | off |
+| Clear margin, in modules | `barcode.quietZone` | the standard for the type · not EAN, UPC or Swiss QR |
+| Width of the narrowest bar, in the report's unit | `barcode.moduleWidth` | worked out from the box |
+| Position of the whole barcode in its box | `style.hAlign` | `Left` (a new barcode in the designer starts at `Center`) |
 
 Details in [R.6](Reference-06-Barcodes).
 

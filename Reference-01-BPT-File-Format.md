@@ -273,6 +273,10 @@ A `field` element names its column in `source`. To read a computed value instead
 | `dpi` | Resolution the bars are generated at |
 | `encoding` · `narrowToWideRatio` | Type-specific settings for linear barcodes |
 | `qrEcLevel` · `aztecEcPercent` · `dataMatrixRectangular` | Type-specific settings for 2D barcodes |
+| `quietZone` | Clear margin in modules, on both sides. Leave it out for the standard margin. Has no effect on EAN, UPC or Swiss QR |
+| `moduleWidth` | Width of the narrowest bar, in `layoutUnit`. Leave it out to fit the box |
+
+There is no alignment key in `barcode`. The element's `style.hAlign` places the barcode in its box.
 
 ### element.subBand
 
@@ -318,7 +322,7 @@ A `field` element names its column in `source`. To read a computed value instead
 | `foreColor` | `#000000` | Text colour |
 | `backColor` | `Transparent` | Fill colour |
 | `foreColorExpression` · `backColorExpression` · `borderColorExpression` | none | Expressions that decide the colour per row |
-| `hAlign` | `Left` | `Left` · `Center` · `Right` |
+| `hAlign` | `Left` | `Left` · `Center` · `Right` · on a barcode, moves the whole barcode — bars and text — in its box ([R.6](Reference-06-Barcodes#position-in-the-box)) |
 | `vAlign` | `Top` | `Top` · `Middle` · `Bottom` |
 | `paddingTop` · `paddingBottom` · `paddingLeft` · `paddingRight` | `0` | Inset in `layoutUnit` |
 | `border` | none | See below |

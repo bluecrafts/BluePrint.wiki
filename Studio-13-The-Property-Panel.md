@@ -85,7 +85,7 @@ Depends on the element:
 | Computed · Barcode | **Expression** |
 | Field · Computed | **Format** — see [Display Formats](Reference-05-Display-Formats) |
 | Text elements | **Wrap Text** · **AutoHeight** |
-| Barcode | **Barcode Format** · **Show Barcode Text** · **Rotation** · **Resolution (DPI)** |
+| Barcode | **Barcode Format** · **Show Barcode Text** · **Rotation** · **Resolution (DPI)** · **Quiet Zone** (not shown for EAN and UPC) · **Module Width** · the settings for the chosen type — see [Barcodes](Reference-06-Barcodes) |
 | Image | **Image File** · **Embedded** · **Size Mode** · **Image DPI** · **Max W / H** · **Transparent** |
 | Any | **Slot No** — see [External Data and Slot Data](Studio-06-External-Data-And-Slot-Data) |
 
@@ -153,6 +153,10 @@ text turned, exactly as the preview and every export do.
 
 HAlign and VAlign place the turned text inside the box. For a column heading at 90, **Center** and
 **Bottom** put the start of every heading on the same line at the bottom of the box.
+
+On a **barcode**, HAlign places the whole barcode, bars and text together, and the tooltip of each
+button says what it does. The buttons are disabled when the barcode is turned 90° or 270°, because
+the alignment then has no effect. See [Position in the box](Reference-06-Barcodes#position-in-the-box).
 
 | Angle | Wrap Text | AutoHeight |
 |---|---|---|

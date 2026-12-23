@@ -200,6 +200,10 @@ Read the stage timings before changing anything — they say whether it was the 
 |---|---|
 | A marker instead of a barcode | The data does not suit the type — a disallowed character, the wrong number of digits, a check digit that disagrees, or more data than the type holds |
 | A barcode smaller than the box | The clear margin comes out of the box you drew. Make the box bigger rather than reducing resolution |
+| A barcode does not line up with the text above and below it | Set its HAlign to the same side as the text. To put the first bar on the edge of the box, also set Clear margin to `0` — see [Position in the box](Reference-06-Barcodes#position-in-the-box) |
+| Bars moved to the side after an update | HAlign now moves the bars as well as the text. Set it to Center for the previous look |
+| Module width has no visible effect | It is in the report's unit, and moves in steps of about 0.26 mm. In a centimetre report `0.025` is 0.25 mm; `0.25` is 2.5 mm and too wide for most boxes |
+| No Quiet Zone setting for EAN or UPC | Those types always use their standard clear margin, because some printed digits sit inside it |
 | Scanners struggle | Too much data in too little space. Shorten the data — narrower bars need a better scanner |
 | Thai text scans as nonsense | DataMatrix has nowhere to declare the character set. Use QR Code or PDF417 |
 

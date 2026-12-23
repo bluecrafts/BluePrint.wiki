@@ -155,6 +155,11 @@ where space is very tight and the code will be read from a screen.
 Each symbology accepts particular content — EAN-13 needs thirteen digits, and so on. A value the
 symbology cannot encode is reported rather than printed as an unreadable code.
 
+**HAlign** places the whole barcode in its box — the bars and the text under them. With **Left** the
+text starts under the first bar; with **Right** it ends under the last one. A new barcode starts out
+centered. The canvas shows the barcode's expression in braces, such as `{[OrderNo]}`, rather than
+bars; the preview shows the bars where they will print.
+
 Details are in [Barcodes](Reference-06-Barcodes).
 
 ---
