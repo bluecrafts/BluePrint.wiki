@@ -139,7 +139,21 @@ with it.
 > invoice with a frame round it.
 
 Also: **page range**, whether images are embedded in the file, and whether the styles are inline.
-Embedded images with inline styles give one self-contained file that survives being emailed.
+Embedded images with inline styles give one self-contained file.
+
+### Sending a report by email
+
+- **As an attachment** — use **Absolute** with embedded images. The reader opens it in a browser and
+  it looks like the PDF.
+- **As the message itself** — use **Pure table** with inline styles. Gmail and Outlook for Windows
+  ignore absolute positions, so an Absolute report falls apart there.
+
+Pure table leaves out Line elements. For a rule under a heading or above a total, set the **bottom
+border** of the labels and fields instead. For a double rule, choose **Double** with a width of 3 or
+more.
+
+Images embedded in the HTML and charts do not show in the message body in Gmail or Outlook for
+Windows. Send those reports as an attachment.
 
 ---
 

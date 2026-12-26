@@ -112,9 +112,32 @@ A single rule. Underlines, separators, the frame of a form.
 |---|---|
 | **Start and end** | The two ends. A line is not a box, so it has ends rather than a width and height |
 | **Colour · Width · Style** | Solid, dashed, dotted |
+| **Line cap** | How the ends are drawn: **Flat**, **Square**, or **Round** |
 
 Dragging either end moves that end only. A line that is very nearly horizontal is worth checking:
 the difference is invisible on screen at low zoom and obvious in print.
+
+### Corners without a gap
+
+A line is as long as its two ends say, and its width is added on both sides. Where a thick horizontal
+line meets a thick vertical one, that leaves a small square missing from the outer corner. **Line
+cap** closes it:
+
+![Three frames drawn with thick lines: Flat leaves a notch at each corner, Square fills it, Round fills it with a rounded corner](images/studio-12-line-cap.png)
+
+| Line cap | Each end | Two lines meeting |
+|---|---|---|
+| **Flat** | Stops exactly at the end point | A notch at the outer corner |
+| **Square** | Runs on by half the line width | A full, square corner |
+| **Round** | Runs on by half the line width, as a half circle | A full corner, rounded on the outside |
+
+- **Set it on both lines.** Then the corner is full whichever of the two is wider.
+- **Solid lines only.** Dashed and dotted lines are always drawn flat; the box is greyed out but keeps
+  its value.
+- **The end points do not change**, so nothing on the page moves.
+- **A line that must not run past another element** — an underline, a separator — should stay **Flat**.
+- **Excel output ignores it** for horizontal and vertical lines: they become cell borders, and Excel
+  joins those itself.
 
 ---
 

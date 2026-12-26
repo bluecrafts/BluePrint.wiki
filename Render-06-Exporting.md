@@ -296,8 +296,20 @@ IReadOnlyList<string> files = report.ExportToHtml(@"out\report.html",
 | `Title` | report name | The page title |
 | `PageRange` | all pages | Which pages to include |
 
-`EmbedImages` with `InlineCss` gives you a single file that can be emailed and will still look
-right.
+`EmbedImages` with `InlineCss` gives you a single self-contained file. How to send it by email depends
+on where the report goes:
+
+- **As an attachment** — keep the default `HtmlLayoutMode.Absolute`. The reader opens it in a browser
+  and it looks like the PDF.
+- **As the message itself** — use `HtmlLayoutMode.TableLayout` with `InlineCss`. Gmail and Outlook for
+  Windows ignore absolute positions, so an absolute report falls apart there.
+
+The table layout leaves out Line elements. For a rule under a heading or above a total, set the bottom
+border of the labels and fields instead. For a double rule, use the `Double` style with a width of 3
+or more.
+
+Images embedded in the HTML and charts do not show in the message body in Gmail or Outlook for
+Windows. Send those reports as an attachment.
 
 ## Images
 
