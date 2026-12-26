@@ -202,7 +202,8 @@ before you make the element wider.
 ### Pen / Shape
 
 For lines and shapes: **Shape** kind, **Round** for the corner radius, and the pen's **Style ·
-Width (px) · Color**.
+Width (px) · Color**. A line also has **Line cap**, which decides how its ends are drawn — see [Corners
+without a gap](Studio-12-Element-Reference#corners-without-a-gap).
 
 ### Sub Band · Chart
 

@@ -194,7 +194,7 @@ Below the property panel, sharing the same column: every element in the report, 
 | Column | Shows |
 |---|---|
 | **Name** | The element's name. An element with no name yet reads *(unnamed)* |
-| **Type** | Label, Field, Computed, Image, Line, Shape, Barcode, Chart, Sub Band |
+| **Type** | Label, Field, Computed, Image, Line, Shape, Barcode, Chart, SubBand |
 | **Band** | Which band it prints in. For an element inside a sub band, the band name is followed by the name of the sub band it sits in |
 
 Click a row and that element is selected on the design surface; select it on the surface and its row

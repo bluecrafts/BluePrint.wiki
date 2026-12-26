@@ -249,7 +249,7 @@ And then, by type:
 | `field` | `source` (the column name), `expression`, `format`, `text`, `autoHeight`, `wrapText`, `stretchToBand`, `slotNo` |
 | `computed` | `expression`, `format`, `autoHeight`, `wrapText`, `stretchToBand` |
 | `image` | `expression`, `imagePath`, `imageData`, `imageDpi`, `sizeMode`, `maxWidth`, `grayscale`, `transparentColor`, `showErrorImage` |
-| `line` | `x1`, `y1`, `x2`, `y2`, `penColor`, `penStyle`, `penWidth`, `stretchToBand` |
+| `line` | `x1`, `y1`, `x2`, `y2`, `penColor`, `penStyle`, `penWidth`, `lineCap`, `stretchToBand` |
 | `shape` | `geometric`, `roundCorner`, `penColor`, `penStyle`, `penWidth`, `stretchToBand` |
 | `barcode` | `expression`, `barcode` (object, see below) |
 | `chart` | `chart` (object), `conditionalFormats` |
@@ -261,6 +261,9 @@ A `field` element names its column in `source`. To read a computed value instead
 **Line elements use `x1, y1, x2, y2` rather than `bounds`.** Those four are in `layoutUnit`, but
 `penWidth` — like every border width in the file — is always in pixels at 96 dpi, whatever
 `layoutUnit` says.
+
+`lineCap` is `flat` (the default), `square`, or `round`. It applies to solid lines only. `penStyle` is
+`solid`, `dashed`, or `dotted`; a shape also accepts `none` for no outline.
 
 ### element.barcode
 

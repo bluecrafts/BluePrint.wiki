@@ -55,8 +55,9 @@ size, wherever it sits, whichever band it is in.
 | **Click a row** | Select that element |
 | **Ctrl+Click** · **Shift+Click** | Add one, or a run of them — across bands |
 | **Double-click** | Select it and scroll the design surface to it |
-| **Ctrl+A** | Every row in the list |
+| **Ctrl+A** | Every row in the list — only the matching ones while a filter is on |
 | **Delete** | Delete the selected elements |
+| **F2** | Rename the element — **Enter** saves, **Esc** cancels |
 
 Right-click a row for **Select All 'Line'** — every element of that same type, in every band, in one
 click. Point it at a line and you have every rule in the report selected; the property panel then
@@ -65,11 +66,23 @@ edits colour and thickness for all of them at once.
 > The same job done on the surface means Ctrl+Click on each one, hunting across bands, and no way to
 > tell whether you missed one. That is what this is for.
 
+Names follow the same rules as the **Name** box in the property panel: letters, digits and `_`, not
+starting with a digit, and no two elements in a report alike. A name that breaks them is not saved,
+and the list says why. Expressions that refer to the old name are not updated.
+
 The right-click menu also carries **Bring to Front**, **Send to Back**, **Delete**, and **Scroll into
 View**, so an element you can only reach from the list can still be ordered, removed, or found.
 
 **Click a column heading to sort.** Sorting by **Type** is what makes the "all of one kind" job a
 single range selection: they arrive next to each other, and Shift+Click takes the lot.
+
+**Type in the Filter box to shorten the list.** It matches any part of the name, the type, or the
+band, in upper or lower case — `line`, `total` and `page header` all work. Clear the box, or press
+**Esc** in it, to see every row again.
+
+Filtering only changes what the list shows. An element that was selected stays selected on the design
+surface even when its row is hidden, and **Ctrl+Click** adds to it. **Select All 'Line'** still means
+every line in the report, not just the rows that match.
 
 ---
 

@@ -245,6 +245,7 @@ switch between them with **Visible only when…**.
 | Colour | `penColor` | black |
 | Colour from an expression | `penColorExpression` | none |
 | Style | `penStyle` | `Solid` |
+| Ends — `Flat`, `Square` or `Round` | `lineCap` | `Flat` |
 | Stretch with the band — the second end moves down | `stretchToBand` | off |
 
 Line elements use their end points rather than `bounds`.
